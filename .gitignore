@@ -16,3 +16,12 @@ yarn-error.log
 /Thumbs.db
 *.log
 /.rnd
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+.idea/
+.vscode/
+
